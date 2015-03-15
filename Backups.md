@@ -34,7 +34,7 @@ Generate the initial Backup configuration and model.
 ```sh
 backup generate:config
 backup generate:model --trigger gitrepositories \
-  --archives --compressors=gzip --notifiers=mail --storages=s3
+  --archives --compressor=gzip --notifiers=mail --storages=s3
 ```
 
 This should generate a configuration file in `/root/Backup/models/`. Basically what you want is the following:
